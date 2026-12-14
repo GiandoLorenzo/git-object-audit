@@ -1,0 +1,1134 @@
+{
+  "schema_version": 1,
+  "scan_completed": true,
+  "repository": {
+    "path": "demo",
+    "git_dir": "demo/.git",
+    "object_format": "sha1",
+    "bare": false
+  },
+  "scope": {
+    "object_inventory": "all_stored_objects_including_configured_alternates",
+    "content": [
+      "blobs",
+      "commit_messages",
+      "annotated_tag_messages"
+    ],
+    "index_paths": true,
+    "working_tree_files": false,
+    "provider_validation": false,
+    "values_included": false
+  },
+  "summary": {
+    "objects_enumerated": 41,
+    "objects_by_type": {
+      "blob": 12,
+      "commit": 11,
+      "tree": 18
+    },
+    "unique_findings": 20,
+    "findings_by_type": {
+      "aws_access_key_id": 5,
+      "aws_secret_access_key": 5,
+      "github_token": 5,
+      "private_key": 5
+    },
+    "content_locations": 20
+  },
+  "findings": [
+    {
+      "id": "aws_access_key_id:177713f61b93d5947a24fb560633e22e5fd8abe67665496561f530bc71bd447f",
+      "type": "aws_access_key_id",
+      "fingerprint_sha256": "177713f61b93d5947a24fb560633e22e5fd8abe67665496561f530bc71bd447f",
+      "details": {
+        "validation": "pattern_only_not_provider_validated"
+      },
+      "locations": [
+        {
+          "object_oid": "556cecb35657d63c2d7a26151cd2e1b35519b707",
+          "content_kind": "blob",
+          "byte_start": 18,
+          "byte_end_exclusive": 38,
+          "line_start": 1,
+          "line_end": 1,
+          "commit_occurrences": [
+            {
+              "commit_oid": "222b9276ce977a33994a67619590d8757e72a055",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "reflog_only",
+              "path": "cases/03-rebase/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDMtcmViYXNlL2NyZWRlbnRpYWxzLmVudg=="
+            },
+            {
+              "commit_oid": "bb50e1738318a89b276674e3762820d1a569caff",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "reflog_only",
+              "path": "cases/03-rebase/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDMtcmViYXNlL2NyZWRlbnRpYWxzLmVudg=="
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "aws_access_key_id:835716efbc8d66e26f53bfe51983b728ee7d52e1a9b2f634dd22f4398c7b78aa",
+      "type": "aws_access_key_id",
+      "fingerprint_sha256": "835716efbc8d66e26f53bfe51983b728ee7d52e1a9b2f634dd22f4398c7b78aa",
+      "details": {
+        "validation": "pattern_only_not_provider_validated"
+      },
+      "locations": [
+        {
+          "object_oid": "8e380a03354133807807ea18697172c2437f3e62",
+          "content_kind": "blob",
+          "byte_start": 18,
+          "byte_end_exclusive": 38,
+          "line_start": 1,
+          "line_end": 1,
+          "commit_occurrences": [
+            {
+              "commit_oid": "0fef9a528b7f78d88b6a4e841f753c6a8daa8973",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "reflog_only",
+              "path": "cases/02-amend/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDItYW1lbmQvY3JlZGVudGlhbHMuZW52"
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "aws_access_key_id:92137196384b9dc864c9405d721a419a4300cb6d4454b44173b880dfb3707563",
+      "type": "aws_access_key_id",
+      "fingerprint_sha256": "92137196384b9dc864c9405d721a419a4300cb6d4454b44173b880dfb3707563",
+      "details": {
+        "validation": "pattern_only_not_provider_validated"
+      },
+      "locations": [
+        {
+          "object_oid": "1e8ea94aa632a4c475a7398bd69454dbdee2d0cb",
+          "content_kind": "blob",
+          "byte_start": 18,
+          "byte_end_exclusive": 38,
+          "line_start": 1,
+          "line_end": 1,
+          "commit_occurrences": [
+            {
+              "commit_oid": "439aca970a6a6450553a5480be036107afc32eb5",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "current_refs_or_HEAD",
+              "path": "cases/01-delete/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDEtZGVsZXRlL2NyZWRlbnRpYWxzLmVudg=="
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "aws_access_key_id:ba93070892e09a27aafa625b8860570e934518f6863e1f06a770a5ceeed2bbd4",
+      "type": "aws_access_key_id",
+      "fingerprint_sha256": "ba93070892e09a27aafa625b8860570e934518f6863e1f06a770a5ceeed2bbd4",
+      "details": {
+        "validation": "pattern_only_not_provider_validated"
+      },
+      "locations": [
+        {
+          "object_oid": "86815f6ba7b1996c936bcbe0ebb4a3a5e118c06c",
+          "content_kind": "blob",
+          "byte_start": 18,
+          "byte_end_exclusive": 38,
+          "line_start": 1,
+          "line_end": 1,
+          "commit_occurrences": [
+            {
+              "commit_oid": "5dc287671c0b9d372c3b9f0c6ba905902f14d829",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "stash_worktree_candidate"
+              ],
+              "reachability": "not_reachable_from_refs_or_reflogs",
+              "path": "cases/05-stash/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDUtc3Rhc2gvY3JlZGVudGlhbHMuZW52"
+            },
+            {
+              "commit_oid": "fb88957f4a57c197af4fa0a2ca7b2ace76292ca9",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "stash_index_candidate"
+              ],
+              "reachability": "not_reachable_from_refs_or_reflogs",
+              "path": "cases/05-stash/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDUtc3Rhc2gvY3JlZGVudGlhbHMuZW52"
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "aws_access_key_id:ebbff5737852eca1808612040f73f3fd4c6e2b130649747979eca2bb0f0f11b0",
+      "type": "aws_access_key_id",
+      "fingerprint_sha256": "ebbff5737852eca1808612040f73f3fd4c6e2b130649747979eca2bb0f0f11b0",
+      "details": {
+        "validation": "pattern_only_not_provider_validated"
+      },
+      "locations": [
+        {
+          "object_oid": "1503d35301204ad3db6b7514317915e6c77e31d5",
+          "content_kind": "blob",
+          "byte_start": 18,
+          "byte_end_exclusive": 38,
+          "line_start": 1,
+          "line_end": 1,
+          "commit_occurrences": [
+            {
+              "commit_oid": "c38984c6b71e8113d7b51ced4763bf816b62823f",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "reflog_only",
+              "path": "cases/04-branch/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDQtYnJhbmNoL2NyZWRlbnRpYWxzLmVudg=="
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "aws_secret_access_key:4405b11a7d00bdfc67f8084de193117a450dc9e9feb1a01f74ea3bd7073a68a8",
+      "type": "aws_secret_access_key",
+      "fingerprint_sha256": "4405b11a7d00bdfc67f8084de193117a450dc9e9feb1a01f74ea3bd7073a68a8",
+      "details": {
+        "validation": "pattern_only_not_provider_validated"
+      },
+      "locations": [
+        {
+          "object_oid": "1e8ea94aa632a4c475a7398bd69454dbdee2d0cb",
+          "content_kind": "blob",
+          "byte_start": 61,
+          "byte_end_exclusive": 101,
+          "line_start": 2,
+          "line_end": 2,
+          "commit_occurrences": [
+            {
+              "commit_oid": "439aca970a6a6450553a5480be036107afc32eb5",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "current_refs_or_HEAD",
+              "path": "cases/01-delete/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDEtZGVsZXRlL2NyZWRlbnRpYWxzLmVudg=="
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "aws_secret_access_key:a98625e842cdd40b1cea2e6b65731a473fdb20f017afa3b4c57071031237a2df",
+      "type": "aws_secret_access_key",
+      "fingerprint_sha256": "a98625e842cdd40b1cea2e6b65731a473fdb20f017afa3b4c57071031237a2df",
+      "details": {
+        "validation": "pattern_only_not_provider_validated"
+      },
+      "locations": [
+        {
+          "object_oid": "86815f6ba7b1996c936bcbe0ebb4a3a5e118c06c",
+          "content_kind": "blob",
+          "byte_start": 61,
+          "byte_end_exclusive": 101,
+          "line_start": 2,
+          "line_end": 2,
+          "commit_occurrences": [
+            {
+              "commit_oid": "5dc287671c0b9d372c3b9f0c6ba905902f14d829",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "stash_worktree_candidate"
+              ],
+              "reachability": "not_reachable_from_refs_or_reflogs",
+              "path": "cases/05-stash/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDUtc3Rhc2gvY3JlZGVudGlhbHMuZW52"
+            },
+            {
+              "commit_oid": "fb88957f4a57c197af4fa0a2ca7b2ace76292ca9",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "stash_index_candidate"
+              ],
+              "reachability": "not_reachable_from_refs_or_reflogs",
+              "path": "cases/05-stash/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDUtc3Rhc2gvY3JlZGVudGlhbHMuZW52"
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "aws_secret_access_key:b6922b86208d3a31a6863fb158ccd2d2a65e3b8f0fb12ec2cc5b66119a24afc2",
+      "type": "aws_secret_access_key",
+      "fingerprint_sha256": "b6922b86208d3a31a6863fb158ccd2d2a65e3b8f0fb12ec2cc5b66119a24afc2",
+      "details": {
+        "validation": "pattern_only_not_provider_validated"
+      },
+      "locations": [
+        {
+          "object_oid": "556cecb35657d63c2d7a26151cd2e1b35519b707",
+          "content_kind": "blob",
+          "byte_start": 61,
+          "byte_end_exclusive": 101,
+          "line_start": 2,
+          "line_end": 2,
+          "commit_occurrences": [
+            {
+              "commit_oid": "222b9276ce977a33994a67619590d8757e72a055",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "reflog_only",
+              "path": "cases/03-rebase/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDMtcmViYXNlL2NyZWRlbnRpYWxzLmVudg=="
+            },
+            {
+              "commit_oid": "bb50e1738318a89b276674e3762820d1a569caff",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "reflog_only",
+              "path": "cases/03-rebase/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDMtcmViYXNlL2NyZWRlbnRpYWxzLmVudg=="
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "aws_secret_access_key:d140adcb0a7316aec88877d07c0ee0f785ca8c1348fb6b3fe19f7391a0b9c735",
+      "type": "aws_secret_access_key",
+      "fingerprint_sha256": "d140adcb0a7316aec88877d07c0ee0f785ca8c1348fb6b3fe19f7391a0b9c735",
+      "details": {
+        "validation": "pattern_only_not_provider_validated"
+      },
+      "locations": [
+        {
+          "object_oid": "1503d35301204ad3db6b7514317915e6c77e31d5",
+          "content_kind": "blob",
+          "byte_start": 61,
+          "byte_end_exclusive": 101,
+          "line_start": 2,
+          "line_end": 2,
+          "commit_occurrences": [
+            {
+              "commit_oid": "c38984c6b71e8113d7b51ced4763bf816b62823f",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "reflog_only",
+              "path": "cases/04-branch/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDQtYnJhbmNoL2NyZWRlbnRpYWxzLmVudg=="
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "aws_secret_access_key:fecc01d67f5c3df9dd7dc2fd14421666b30533cdba255c745d8d77fc1c07c15c",
+      "type": "aws_secret_access_key",
+      "fingerprint_sha256": "fecc01d67f5c3df9dd7dc2fd14421666b30533cdba255c745d8d77fc1c07c15c",
+      "details": {
+        "validation": "pattern_only_not_provider_validated"
+      },
+      "locations": [
+        {
+          "object_oid": "8e380a03354133807807ea18697172c2437f3e62",
+          "content_kind": "blob",
+          "byte_start": 61,
+          "byte_end_exclusive": 101,
+          "line_start": 2,
+          "line_end": 2,
+          "commit_occurrences": [
+            {
+              "commit_oid": "0fef9a528b7f78d88b6a4e841f753c6a8daa8973",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "reflog_only",
+              "path": "cases/02-amend/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDItYW1lbmQvY3JlZGVudGlhbHMuZW52"
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "github_token:51f136b3d9f95b8e56cb5e281f62332b035c76c80c82ede8ccd3b6419a213170",
+      "type": "github_token",
+      "fingerprint_sha256": "51f136b3d9f95b8e56cb5e281f62332b035c76c80c82ede8ccd3b6419a213170",
+      "details": {
+        "validation": "pattern_only_not_provider_validated"
+      },
+      "locations": [
+        {
+          "object_oid": "1e8ea94aa632a4c475a7398bd69454dbdee2d0cb",
+          "content_kind": "blob",
+          "byte_start": 115,
+          "byte_end_exclusive": 155,
+          "line_start": 3,
+          "line_end": 3,
+          "commit_occurrences": [
+            {
+              "commit_oid": "439aca970a6a6450553a5480be036107afc32eb5",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "current_refs_or_HEAD",
+              "path": "cases/01-delete/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDEtZGVsZXRlL2NyZWRlbnRpYWxzLmVudg=="
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "github_token:6158d33dbee0591cccc6277b993e5f0f577c396198175b206f87883a4f497329",
+      "type": "github_token",
+      "fingerprint_sha256": "6158d33dbee0591cccc6277b993e5f0f577c396198175b206f87883a4f497329",
+      "details": {
+        "validation": "pattern_only_not_provider_validated"
+      },
+      "locations": [
+        {
+          "object_oid": "1503d35301204ad3db6b7514317915e6c77e31d5",
+          "content_kind": "blob",
+          "byte_start": 115,
+          "byte_end_exclusive": 155,
+          "line_start": 3,
+          "line_end": 3,
+          "commit_occurrences": [
+            {
+              "commit_oid": "c38984c6b71e8113d7b51ced4763bf816b62823f",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "reflog_only",
+              "path": "cases/04-branch/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDQtYnJhbmNoL2NyZWRlbnRpYWxzLmVudg=="
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "github_token:7771393c5af0f72b0dd980e6287de595477b2e901361e6148b48c2e589e9e2bb",
+      "type": "github_token",
+      "fingerprint_sha256": "7771393c5af0f72b0dd980e6287de595477b2e901361e6148b48c2e589e9e2bb",
+      "details": {
+        "validation": "pattern_only_not_provider_validated"
+      },
+      "locations": [
+        {
+          "object_oid": "86815f6ba7b1996c936bcbe0ebb4a3a5e118c06c",
+          "content_kind": "blob",
+          "byte_start": 115,
+          "byte_end_exclusive": 155,
+          "line_start": 3,
+          "line_end": 3,
+          "commit_occurrences": [
+            {
+              "commit_oid": "5dc287671c0b9d372c3b9f0c6ba905902f14d829",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "stash_worktree_candidate"
+              ],
+              "reachability": "not_reachable_from_refs_or_reflogs",
+              "path": "cases/05-stash/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDUtc3Rhc2gvY3JlZGVudGlhbHMuZW52"
+            },
+            {
+              "commit_oid": "fb88957f4a57c197af4fa0a2ca7b2ace76292ca9",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "stash_index_candidate"
+              ],
+              "reachability": "not_reachable_from_refs_or_reflogs",
+              "path": "cases/05-stash/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDUtc3Rhc2gvY3JlZGVudGlhbHMuZW52"
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "github_token:91b650aac886fad91d8c671697b3b6ccea019e67dea291544e834572bfc74530",
+      "type": "github_token",
+      "fingerprint_sha256": "91b650aac886fad91d8c671697b3b6ccea019e67dea291544e834572bfc74530",
+      "details": {
+        "validation": "pattern_only_not_provider_validated"
+      },
+      "locations": [
+        {
+          "object_oid": "8e380a03354133807807ea18697172c2437f3e62",
+          "content_kind": "blob",
+          "byte_start": 115,
+          "byte_end_exclusive": 155,
+          "line_start": 3,
+          "line_end": 3,
+          "commit_occurrences": [
+            {
+              "commit_oid": "0fef9a528b7f78d88b6a4e841f753c6a8daa8973",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "reflog_only",
+              "path": "cases/02-amend/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDItYW1lbmQvY3JlZGVudGlhbHMuZW52"
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "github_token:d60d970e70b56fee706965359062591d6cd05df688229cfeb37ea2d40d696d5d",
+      "type": "github_token",
+      "fingerprint_sha256": "d60d970e70b56fee706965359062591d6cd05df688229cfeb37ea2d40d696d5d",
+      "details": {
+        "validation": "pattern_only_not_provider_validated"
+      },
+      "locations": [
+        {
+          "object_oid": "556cecb35657d63c2d7a26151cd2e1b35519b707",
+          "content_kind": "blob",
+          "byte_start": 115,
+          "byte_end_exclusive": 155,
+          "line_start": 3,
+          "line_end": 3,
+          "commit_occurrences": [
+            {
+              "commit_oid": "222b9276ce977a33994a67619590d8757e72a055",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "reflog_only",
+              "path": "cases/03-rebase/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDMtcmViYXNlL2NyZWRlbnRpYWxzLmVudg=="
+            },
+            {
+              "commit_oid": "bb50e1738318a89b276674e3762820d1a569caff",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "reflog_only",
+              "path": "cases/03-rebase/credentials.env",
+              "path_bytes_base64": "Y2FzZXMvMDMtcmViYXNlL2NyZWRlbnRpYWxzLmVudg=="
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "private_key:4139b13e7d5f0a7c036735293c46055c3c48dfa33d6a72eae8dba82a37ee2f6a",
+      "type": "private_key",
+      "fingerprint_sha256": "4139b13e7d5f0a7c036735293c46055c3c48dfa33d6a72eae8dba82a37ee2f6a",
+      "details": {
+        "validation": "base64_envelope_only_not_cryptographically_validated",
+        "format": "PRIVATE KEY",
+        "payload_sha256": "ccc76a4bc057f5db8a3bfe0839c1db177b424c9e3a1574cf001d224cea323fdc"
+      },
+      "locations": [
+        {
+          "object_oid": "e2d9763aa719aa8247773640f09f3d605f2453bf",
+          "content_kind": "blob",
+          "byte_start": 0,
+          "byte_end_exclusive": 90,
+          "line_start": 1,
+          "line_end": 3,
+          "commit_occurrences": [
+            {
+              "commit_oid": "c38984c6b71e8113d7b51ced4763bf816b62823f",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "reflog_only",
+              "path": "cases/04-branch/private-key.pem",
+              "path_bytes_base64": "Y2FzZXMvMDQtYnJhbmNoL3ByaXZhdGUta2V5LnBlbQ=="
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "private_key:66fb22d3c7d5c8d7ecdf75c41226390de0456ce41df9899278a5775b185adc68",
+      "type": "private_key",
+      "fingerprint_sha256": "66fb22d3c7d5c8d7ecdf75c41226390de0456ce41df9899278a5775b185adc68",
+      "details": {
+        "validation": "base64_envelope_only_not_cryptographically_validated",
+        "format": "PRIVATE KEY",
+        "payload_sha256": "077d665412313273eeca58d64b3c71623250a34927ebc2ca02930e02d50bee27"
+      },
+      "locations": [
+        {
+          "object_oid": "4bc7a9166c79c1aa733cfb4a842d5a881154016b",
+          "content_kind": "blob",
+          "byte_start": 0,
+          "byte_end_exclusive": 90,
+          "line_start": 1,
+          "line_end": 3,
+          "commit_occurrences": [
+            {
+              "commit_oid": "439aca970a6a6450553a5480be036107afc32eb5",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "current_refs_or_HEAD",
+              "path": "cases/01-delete/private-key.pem",
+              "path_bytes_base64": "Y2FzZXMvMDEtZGVsZXRlL3ByaXZhdGUta2V5LnBlbQ=="
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "private_key:92a24b799d25f1331927e4e76c622c599dcbc5a730797efd2803640cc1508c6f",
+      "type": "private_key",
+      "fingerprint_sha256": "92a24b799d25f1331927e4e76c622c599dcbc5a730797efd2803640cc1508c6f",
+      "details": {
+        "validation": "base64_envelope_only_not_cryptographically_validated",
+        "format": "PRIVATE KEY",
+        "payload_sha256": "0edbe40fc4eb54e2b2fce13b3f32c984257a183530b4b92596b24780ba65b1ef"
+      },
+      "locations": [
+        {
+          "object_oid": "0d246ac7f84f2a76321c54bec61f28e6e2d9c636",
+          "content_kind": "blob",
+          "byte_start": 0,
+          "byte_end_exclusive": 90,
+          "line_start": 1,
+          "line_end": 3,
+          "commit_occurrences": [
+            {
+              "commit_oid": "222b9276ce977a33994a67619590d8757e72a055",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "reflog_only",
+              "path": "cases/03-rebase/private-key.pem",
+              "path_bytes_base64": "Y2FzZXMvMDMtcmViYXNlL3ByaXZhdGUta2V5LnBlbQ=="
+            },
+            {
+              "commit_oid": "bb50e1738318a89b276674e3762820d1a569caff",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "reflog_only",
+              "path": "cases/03-rebase/private-key.pem",
+              "path_bytes_base64": "Y2FzZXMvMDMtcmViYXNlL3ByaXZhdGUta2V5LnBlbQ=="
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "private_key:9bca55842381838b7aa194d8457af62eb1a4589de719be47b0de6bc169315f47",
+      "type": "private_key",
+      "fingerprint_sha256": "9bca55842381838b7aa194d8457af62eb1a4589de719be47b0de6bc169315f47",
+      "details": {
+        "validation": "base64_envelope_only_not_cryptographically_validated",
+        "format": "PRIVATE KEY",
+        "payload_sha256": "b42b2011968c4f3380086be21256bd88f191ce29f2a6178ba9ee1dc48578674b"
+      },
+      "locations": [
+        {
+          "object_oid": "ace8ff85993d209c796701301f73d0d5cf693a49",
+          "content_kind": "blob",
+          "byte_start": 0,
+          "byte_end_exclusive": 90,
+          "line_start": 1,
+          "line_end": 3,
+          "commit_occurrences": [
+            {
+              "commit_oid": "5dc287671c0b9d372c3b9f0c6ba905902f14d829",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "stash_worktree_candidate"
+              ],
+              "reachability": "not_reachable_from_refs_or_reflogs",
+              "path": "cases/05-stash/private-key.pem",
+              "path_bytes_base64": "Y2FzZXMvMDUtc3Rhc2gvcHJpdmF0ZS1rZXkucGVt"
+            },
+            {
+              "commit_oid": "fb88957f4a57c197af4fa0a2ca7b2ace76292ca9",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "stash_index_candidate"
+              ],
+              "reachability": "not_reachable_from_refs_or_reflogs",
+              "path": "cases/05-stash/private-key.pem",
+              "path_bytes_base64": "Y2FzZXMvMDUtc3Rhc2gvcHJpdmF0ZS1rZXkucGVt"
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    },
+    {
+      "id": "private_key:ac2ae8177e25347d2c4bd5c21d8168921f1d3852b1efe28753fd45d6a6baef6b",
+      "type": "private_key",
+      "fingerprint_sha256": "ac2ae8177e25347d2c4bd5c21d8168921f1d3852b1efe28753fd45d6a6baef6b",
+      "details": {
+        "validation": "base64_envelope_only_not_cryptographically_validated",
+        "format": "PRIVATE KEY",
+        "payload_sha256": "321b18b5c8fe0fb6cead887f9c8c62915d1244e26633e1e5d2b579cc102f51de"
+      },
+      "locations": [
+        {
+          "object_oid": "5285c2f7576bfa56ad636395d4929fe872ceaad7",
+          "content_kind": "blob",
+          "byte_start": 0,
+          "byte_end_exclusive": 90,
+          "line_start": 1,
+          "line_end": 3,
+          "commit_occurrences": [
+            {
+              "commit_oid": "0fef9a528b7f78d88b6a4e841f753c6a8daa8973",
+              "author": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "committer": {
+                "name": "Lab Author",
+                "email": "lab@example.invalid",
+                "date": "2026-01-15T12:00:00+00:00",
+                "unix_timestamp": 1768478400,
+                "timezone": "+0000"
+              },
+              "context": [
+                "commit_snapshot"
+              ],
+              "reachability": "reflog_only",
+              "path": "cases/02-amend/private-key.pem",
+              "path_bytes_base64": "Y2FzZXMvMDItYW1lbmQvcHJpdmF0ZS1rZXkucGVt"
+            }
+          ],
+          "index_paths": [],
+          "tree_entries": []
+        }
+      ]
+    }
+  ]
+}
